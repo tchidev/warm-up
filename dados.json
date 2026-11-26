@@ -1,0 +1,142 @@
+[
+  {
+    "id": "usr_8f92a1b4-c3d4-4e5f-9a0b-1c2d3e4f5a6b",
+    "ativo": true,
+    "dados_pessoais": {
+      "nome_completo": "Camila Ferreira Vasconcelos",
+      "cpf": "412.889.301-09",
+      "data_nascimento": "1991-04-18",
+      "genero": "Feminino",
+      "estado_civil": "Casada"
+    },
+    "contato": {
+      "email": "camila.vasconcelos@exemplo.com.br",
+      "telefone_celular": "+55 31 99842-1104",
+      "preferencia_contato": "WhatsApp"
+    },
+    "endereco": {
+      "logradouro": "Rua Sergipe",
+      "numero": "1140",
+      "complemento": "Apto 802",
+      "bairro": "Savassi",
+      "cidade": "Belo Horizonte",
+      "estado": "MG",
+      "cep": "30130-171",
+      "pais": "Brasil",
+      "coordenadas": {
+        "latitude": -19.9356,
+        "longitude": -43.9369
+      }
+    },
+    "profissional": {
+      "cargo": "Engenheira de Dados Sênior",
+      "empresa": "NuvemSul Tecnologia Ltda",
+      "salario_mensal": 14850.00,
+      "moeda": "BRL",
+      "habilidades": ["Python", "SQL", "Apache Spark", "AWS"]
+    },
+    "historico_pedidos": [
+      {
+        "pedido_id": "PED-2026-0041",
+        "data": "2026-10-12T14:22:09Z",
+        "valor_total": 489.90,
+        "status": "Entregue"
+      },
+      {
+        "pedido_id": "PED-2026-0198",
+        "data": "2026-11-03T09:15:44Z",
+        "valor_total": 129.50,
+        "status": "Em trânsito"
+      }
+    ],
+    "criado_em": "2023-06-15T10:00:00Z",
+    "atualizado_em": "2026-11-03T09:16:00Z"
+  },
+  {
+    "id": "usr_3e71d9c2-a1b0-4f8e-8d7c-6b5a4f3e2d1c",
+    "ativo": true,
+    "dados_pessoais": {
+      "nome_completo": "Rafael Mendes Alencar",
+      "cpf": "298.745.612-84",
+      "data_nascimento": "1985-11-29",
+      "genero": "Masculino",
+      "estado_civil": "Solteiro"
+    },
+    "contato": {
+      "email": "rafael.alencar85@exemplo.com.br",
+      "telefone_celular": "+55 11 98711-5539",
+      "preferencia_contato": "E-mail"
+    },
+    "endereco": {
+      "logradouro": "Avenida Brigadeiro Faria Lima",
+      "numero": "2355",
+      "complemento": "Conjunto 1405",
+      "bairro": "Jardim Paulistano",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01452-000",
+      "pais": "Brasil",
+      "coordenadas": {
+        "latitude": -23.5768,
+        "longitude": -46.6881
+      }
+    },
+    "profissional": {
+      "cargo": "Arquiteto de Soluções",
+      "empresa": "Vértice Sistemas Financeiros",
+      "salario_mensal": 18200.50,
+      "moeda": "BRL",
+      "habilidades": ["Kubernetes", "Go", "Arquitetura de Microsserviços", "Terraform"]
+    },
+    "historico_pedidos": [
+      {
+        "pedido_id": "PED-2026-0089",
+        "data": "2026-09-28T18:40:12Z",
+        "valor_total": 2340.00,
+        "status": "Entregue"
+      }
+    ],
+    "criado_em": "2022-01-20T16:45:10Z",
+    "atualizado_em": "2026-09-29T08:12:33Z"
+  },
+  {
+    "id": "usr_9a45b6c7-d8e9-4012-b3c4-d5e6f7a8b9c0",
+    "ativo": false,
+    "dados_pessoais": {
+      "nome_completo": "Beatriz Nogueira Tavares",
+      "cpf": "605.134.928-51",
+      "data_nascimento": "1996-08-03",
+      "genero": "Feminino",
+      "estado_civil": "Divorciada"
+    },
+    "contato": {
+      "email": "bia.tavares@exemplo.com.br",
+      "telefone_celular": "+55 41 99104-7782",
+      "preferencia_contato": "Telefone"
+    },
+    "endereco": {
+      "logradouro": "Rua Comendador Araújo",
+      "numero": "510",
+      "complemento": "Casa 2",
+      "bairro": "Centro",
+      "cidade": "Curitiba",
+      "estado": "PR",
+      "cep": "80420-000",
+      "pais": "Brasil",
+      "coordenadas": {
+        "latitude": -25.4351,
+        "longitude": -49.2775
+      }
+    },
+    "profissional": {
+      "cargo": "Designer de Produto (UX/UI)",
+      "empresa": "Estúdio Araucária Digital",
+      "salario_mensal": 9400.00,
+      "moeda": "BRL",
+      "habilidades": ["Figma", "Design Systems", "Pesquisa com Usuários", "Prototipagem"]
+    },
+    "historico_pedidos": [],
+    "criado_em": "2024-03-11T11:30:00Z",
+    "atualizado_em": "2026-05-19T17:05:21Z"
+  }
+]
