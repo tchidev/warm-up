@@ -24,22 +24,19 @@ class Endereco(BaseModel):
     estado: str
     cep: str
     pais: str
-    coordenadas: dict[str, float]  # Exemplo: {"latitude": -23.5505, "longitude": -46.6333}
-
+    coordenadas: dict[str, float] 
 class Profissional(BaseModel):
     cargo: str
     empresa: str
     salario_mensal: float
     moeda: str
     habilidades: list[str]
-
 class Pedido(BaseModel): 
     pedido_id: str
     data: datetime
     valor_total: float
     status: str
 
-# Classe pai
 class Usuario(BaseModel):
     id: str
     ativo: bool

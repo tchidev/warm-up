@@ -27,7 +27,7 @@ The root `Usuario` model validates complex payloads composed of five nested sche
 ## How to Run
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/tchidev/warm-up.git](https://github.com/tchidev/warm-up.git)
+git clone https://github.com/tchidev/warm-up.git
 cd warm-up
 
 # 2. Create and activate a virtual environment
